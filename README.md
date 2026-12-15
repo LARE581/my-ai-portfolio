@@ -26,13 +26,9 @@
 
 ## Individual AI Mini-Project
 
-**Project:** AI-Based MCQ Quiz Generator from Question Bank
+**Project:** Household Energy Usage Advisor 
 
 **Description:** A Streamlit application that generates multiple-choice questions from a question bank, provides answer options and explanations, and allows users to attempt quizzes and view their scores.
-
-**Live Application:** [Open MCQ Quiz Generator](https://myaiportfolio44130898-kvxxzsd3skuqtecx6mtqtj.streamlit.app/)
-
-**Source Code:** [View Project Files](./4-mini-project/AI-30_MCQ_Quiz_Generator/)
 
 ## Learning Reflection
 
