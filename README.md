@@ -28,7 +28,7 @@
 
 **Project:** Household Energy Usage Advisor 
 
-**Description:** A Streamlit application that generates multiple-choice questions from a question bank, provides answer options and explanations, and allows users to attempt quizzes and view their scores.
+**Description:** A Streamlit application for exploring household electricity usage, estimating a sample slab bill, and asking for pattern-linked energy-saving suggestions. Pandas performs the data processing and all bill calculations; Groq is used only for bounded-language tasks.
 
 ## Learning Reflection
 
